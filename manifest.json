@@ -1,13 +1,13 @@
 {
-  "name": "Shafi Digital & Noble Aid",
-  "short_name": "Shafi Hub",
+  "name": "Noble Digital & Aid",
+  "short_name": "Noble Digital",
   "start_url": "/noble-web/",
   "display": "standalone",
   "background_color": "#0f172a",
   "theme_color": "#0284c7",
   "icons": [
     {
-      "src": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
+      "src": "https://cdn-icons-png.flaticon.com/512/1006/1006771.png",
       "sizes": "512x512",
       "type": "image/png"
     }
